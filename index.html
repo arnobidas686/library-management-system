@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📚 Library Management System</h1>
+        <p>Manage Books, Students and Transactions</p>
+    </header>
+
+    <nav>
+        <button onclick="showSection('dashboard')">Dashboard</button>
+        <button onclick="showSection('books')">Books</button>
+        <button onclick="showSection('add')">Add Book</button>
+        <button onclick="showSection('issue')">Issue Book</button>
+        <button onclick="showSection('return')">Return Book</button>
+        <button onclick="showSection('members')">Members</button>
+        <button onclick="showSection('transactions')">Transactions</button>
+    </nav>
+
+    <main>
+
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+            <div class="cards">
+                <div class="card">Total Books: <span id="totalBooks">0</span></div>
+                <div class="card">Available: <span id="availableBooks">0</span></div>
+                <div class="card">Issued: <span id="issuedBooks">0</span></div>
+                <div class="card">Members: <span id="totalMembers">0</span></div>
+            </div>
+        </section>
+
+        <section id="books" hidden>
+            <h2>Book Records</h2>
+            <input type="text" id="searchBook"
+                   placeholder="Search by Book ID or Title">
+            <button onclick="searchBooks()">Search</button>
+            <div id="bookList"></div>
+        </section>
+
+        <section id="add" hidden>
+            <h2>Add New Book</h2>
+            <input id="bookID" type="number" placeholder="Book ID">
+            <input id="bookTitle" placeholder="Book Title">
+            <input id="bookAuthor" placeholder="Author Name">
+            <button onclick="addBook()">Add Book</button>
+        </section>
+
+        <section id="issue" hidden>
+            <h2>Issue Book</h2>
+            <input id="issueID" type="number" placeholder="Book ID">
+            <input id="studentName" placeholder="Student Name">
+            <input id="issueDate" type="date">
+            <button onclick="issueBook()">Issue Book</button>
+        </section>
+
+        <section id="return" hidden>
+            <h2>Return Book</h2>
+            <input id="returnID" type="number" placeholder="Book ID">
+            <input id="daysKept" type="number"
+                   placeholder="Number of days kept">
+            <button onclick="returnBook()">Return Book</button>
+            <div id="fineResult"></div>
+        </section>
+
+        <section id="members" hidden>
+            <h2>Library Members</h2>
+            <input id="memberName" placeholder="Student Name">
+            <input id="memberID" placeholder="Student ID">
+            <button onclick="addMember()">Add Member</button>
+            <div id="memberList"></div>
+        </section>
+
+        <section id="transactions" hidden>
+            <h2>Recent Transactions</h2>
+            <div id="transactionList"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Library Management System | DSA Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
