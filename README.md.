@@ -1,0 +1,34 @@
+Library Management System
+
+Project Overview
+
+This project is an interactive Library Management System developed as a web-based demonstration of basic library operations.
+
+Features
+
+- Add and display books
+- Search books by ID or title
+- Issue books to students
+- Return books and calculate late fines
+- Add and display library members
+- Remove available books
+- View recent transactions
+
+Fine Calculation
+
+The borrowing period is 14 days. A fine of ₹5 is charged for each additional day.
+
+Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Browser Local Storage
+
+How to Use
+
+Open the website and use the navigation menu to access the different library management features.
+
+Note
+
+Data is stored locally in the visitor's browser. Different visitors do not share the same records.
